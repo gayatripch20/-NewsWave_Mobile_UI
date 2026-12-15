@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NewsWave — Mobile News App UI Prototype
 
 SkillPilots Day 19: Mobile UI Patterns.
@@ -19,3 +20,7 @@ Bottom navigation, story-to-article navigation, save/unsave, saved list, search 
 
 ## Important
 This ZIP contains a coded prototype and design handoff materials, not a hosted Figma file. If SkillPilots specifically requests Figma, recreate/import these screens in Figma and provide your own Figma link and screenshots.
+=======
+# -NewsWave_Mobile_UI
+NewsWave Mobile UI Project
+>>>>>>> 2f1fc699d06f975835a9e50ff966865ee815e625
