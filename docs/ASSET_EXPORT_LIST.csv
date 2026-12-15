@@ -1,0 +1,8 @@
+Asset name,Format,Recommended size,Usage,Status
+NewsWave logo mark,SVG,64x64,Brand identity,Text mark included in HTML
+Top story image,PNG or JPG,1200x800,Home hero and article hero,CSS abstract placeholder
+Technology thumbnail,PNG or JPG,600x600,Technology story card,CSS abstract placeholder
+Science thumbnail,PNG or JPG,600x600,Science story card,CSS abstract placeholder
+Business thumbnail,PNG or JPG,600x600,Business story card,CSS abstract placeholder
+Author avatar,PNG or JPG,128x128,Byline,Initial placeholder
+App icon,PNG,512x512,App identity,Not included
